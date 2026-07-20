@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Koeser & Dr. Mentler – Premium Zahnarztpraxis in Dortmund Innenstadt. Modernste Zahnmedizin mit persönlicher Betreuung. Jetzt Termin vereinbaren." />
+  <meta name="keywords" content="Zahnarzt Dortmund, Zahnklinik Innenstadt, Dr. Koeser, Dr. Mentler, Implantate, Bleaching, Prophylaxe" />
+  <meta property="og:title" content="Dr. Koeser & Dr. Mentler – Zahnarzt Dortmund Innenstadt" />
+  <meta property="og:description" content="Premium Zahnmedizin im Herzen von Dortmund. Modernste Technik, persönliche Betreuung." />
+  <meta name="theme-color" content="#0E5A73" />
+  <title>Dr. Koeser & Dr. Mentler – Zahnarzt Dortmund Innenstadt | Praxis am Wall</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <span class="loader__line"></span>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav__logo">
+      <a href="#hero" aria-label="Home">
+        <span class="nav__logo-mark">✦</span>
+        <span class="nav__logo-text">Praxis am Wall</span>
+      </a>
+    </div>
+    <div class="nav__links" id="nav-links">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#treatments" class="nav__link">Treatments</a>
+      <a href="#reviews" class="nav__link">Reviews</a>
+      <a href="#gallery" class="nav__link">Gallery</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </div>
+    <div class="nav__cta">
+      <a href="#appointment" class="btn btn--primary" id="nav-book-btn">Book Appointment</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <div class="hero__bg">
+      <img src="hero_clinic.jpg" alt="Praxis am Wall – Premium Dental Clinic Interior" class="hero__img" />
+      <div class="hero__overlay"></div>
+      <div class="hero__gradient"></div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal-up">
+        <span class="hero__dot"></span>
+        Dortmund Innenstadt · Since 1990
+      </div>
+      <h1 class="hero__headline reveal-up">
+        Modern Dentistry<br />
+        <em>in the Heart of</em><br />
+        Dortmund
+      </h1>
+      <p class="hero__sub reveal-up">
+        Expert dental care combining advanced technology<br class="hero__break" />
+        with a warm, patient-focused experience.
+      </p>
+      <div class="hero__actions reveal-up">
+        <a href="#appointment" class="btn btn--hero-primary" id="hero-book-btn">Book Appointment</a>
+        <a href="#about" class="btn btn--hero-ghost" id="hero-doctors-btn">Meet Our Doctors</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <div class="hero__trust reveal-up">
+      <div class="hero__stars" aria-label="5 star rating">★★★★★</div>
+      <div class="hero__rating-num">4.9</div>
+      <div class="hero__rating-label">· 107 Google Reviews</div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Professional Teeth Cleaning</span>
+      <span class="marquee-dot">✦</span>
+      <span>Dental Implants</span>
+      <span class="marquee-dot">✦</span>
+      <span>Teeth Whitening</span>
+      <span class="marquee-dot">✦</span>
+      <span>Root Canal Treatment</span>
+      <span class="marquee-dot">✦</span>
+      <span>Cosmetic Dentistry</span>
+      <span class="marquee-dot">✦</span>
+      <span>Preventive Dentistry</span>
+      <span class="marquee-dot">✦</span>
+      <span>Professional Teeth Cleaning</span>
+      <span class="marquee-dot">✦</span>
+      <span>Dental Implants</span>
+      <span class="marquee-dot">✦</span>
+      <span>Teeth Whitening</span>
+      <span class="marquee-dot">✦</span>
+      <span>Root Canal Treatment</span>
+      <span class="marquee-dot">✦</span>
+      <span>Cosmetic Dentistry</span>
+      <span class="marquee-dot">✦</span>
+      <span>Preventive Dentistry</span>
+      <span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== TRUST SECTION ========== -->
+  <section class="trust" id="trust" aria-label="Trust and Ratings">
+    <div class="trust__inner">
+      <div class="trust__left reveal-up">
+        <div class="trust__stars" aria-label="5 star rating">★★★★★</div>
+        <div class="trust__rating">
+          <span class="trust__number">4.9</span>
+          <div class="trust__meta">
+            <span class="trust__reviews">107+ Reviews</span>
+            <span class="trust__source">Google Reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="trust__divider" aria-hidden="true"></div>
+      <div class="trust__right reveal-up">
+        <blockquote class="trust__quote">
+          "Exceptional care with gentle hands — the team makes every visit feel comfortable and reassuring."
+        </blockquote>
+        <div class="trust__stats">
+          <div class="trust__stat">
+            <span class="trust__stat-num">30+</span>
+            <span class="trust__stat-label">Years of Experience</span>
+          </div>
+          <div class="trust__stat">
+            <span class="trust__stat-num">100%</span>
+            <span class="trust__stat-label">Patient Satisfaction</span>
+          </div>
+          <div class="trust__stat">
+            <span class="trust__stat-num">7</span>
+            <span class="trust__stat-label">Specializations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about" aria-label="About the Clinic">
+    <div class="about__header">
+      <div class="about__label reveal-up">Our Philosophy</div>
+      <h2 class="about__headline reveal-up">
+        Where Clinical Excellence<br />
+        <em>Meets Human Care</em>
+      </h2>
+    </div>
+
+    <div class="about__editorial">
+      <!-- Left block -->
+      <div class="about__image-block reveal-left">
+        <div class="about__image-wrap">
+          <img src="reception_area.jpg" alt="Praxis am Wall – Elegant Reception" loading="lazy" />
+        </div>
+        <div class="about__image-caption">Praxis am Wall, Dortmund</div>
+      </div>
+      <!-- Right content -->
+      <div class="about__text-block reveal-right">
+        <p class="about__lead">
+          At Praxis am Wall, we believe that world-class dentistry begins with genuine human connection. Our clinic fuses the precision of modern technology with the warmth of personalised care.
+        </p>
+        <div class="about__pillars">
+          <div class="about__pillar">
+            <span class="about__pillar-num">01</span>
+            <div>
+              <h3 class="about__pillar-title">Advanced Technology</h3>
+              <p class="about__pillar-text">State-of-the-art digital diagnostics, 3D imaging, and laser dentistry for precise, comfortable treatment.</p>
+            </div>
+          </div>
+          <div class="about__pillar">
+            <span class="about__pillar-num">02</span>
+            <div>
+              <h3 class="about__pillar-title">Patient-Centered Care</h3>
+              <p class="about__pillar-text">Every treatment plan is crafted around your individual needs, concerns, and aesthetic goals.</p>
+            </div>
+          </div>
+          <div class="about__pillar">
+            <span class="about__pillar-num">03</span>
+            <div>
+              <h3 class="about__pillar-title">Transparent Consultation</h3>
+              <p class="about__pillar-text">Clear communication at every stage — no hidden costs, no surprises, just honest expert guidance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctors -->
+    <div class="doctors" id="doctors">
+      <div class="doctors__header reveal-up">
+        <div class="doctors__label">The Team</div>
+        <h2 class="doctors__headline">Meet Your Doctors</h2>
+      </div>
+      <div class="doctors__grid">
+        <div class="doctor-card reveal-up">
+          <div class="doctor-card__img-wrap">
+            <img src="doctor_portrait.jpg" alt="Dr. Johannes Koeser" loading="lazy" />
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Johannes Koeser</h3>
+            <span class="doctor-card__title">Principal Dentist & Co-Founder</span>
+            <p class="doctor-card__bio">With decades of experience in restorative and cosmetic dentistry, Dr. Koeser brings artistry and precision to every procedure, combining modern techniques with a deeply personal approach.</p>
+          </div>
+        </div>
+        <div class="doctor-card reveal-up" style="--delay: 0.15s">
+          <div class="doctor-card__img-wrap doctor-card__img-wrap--alt">
+            <img src="treatment_room.jpg" alt="Dr. Mentler's modern treatment room" loading="lazy" />
+          </div>
+          <div class="doctor-card__info">
+            <h3 class="doctor-card__name">Dr. Mentler</h3>
+            <span class="doctor-card__title">Specialist · Implantology & Aesthetics</span>
+            <p class="doctor-card__bio">Dr. Mentler specialises in implantology and aesthetic dentistry, dedicated to restoring smiles with precision and empathy — ensuring every patient feels at ease throughout their journey.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TREATMENTS ========== -->
+  <section class="treatments" id="treatments" aria-label="Dental Treatments">
+    <div class="treatments__header reveal-up">
+      <div class="treatments__label">Our Expertise</div>
+      <h2 class="treatments__headline">
+        Comprehensive Dental<br /><em>Excellence</em>
+      </h2>
+    </div>
+
+    <!-- Treatment items - alternating layout -->
+    <div class="treatment-item reveal-up">
+      <div class="treatment-item__image">
+        <img src="whitening_service.jpg" alt="Professional Teeth Cleaning" loading="lazy" />
+      </div>
+      <div class="treatment-item__content">
+        <span class="treatment-item__num">01</span>
+        <h3 class="treatment-item__title">Professional<br />Teeth Cleaning</h3>
+        <p class="treatment-item__text">Our professional prophylaxis removes plaque and tartar buildup that daily brushing can't reach, leaving your teeth brilliantly clean and your gums healthy. A foundation of lifelong oral health.</p>
+        <a href="#appointment" class="treatment-item__link" id="treatment-cleaning-link">Book a Session →</a>
+      </div>
+    </div>
+
+    <div class="treatment-item treatment-item--reverse reveal-up">
+      <div class="treatment-item__image">
+        <img src="hero_clinic.jpg" alt="Dental Implants" loading="lazy" />
+      </div>
+      <div class="treatment-item__content">
+        <span class="treatment-item__num">02</span>
+        <h3 class="treatment-item__title">Dental<br />Implants</h3>
+        <p class="treatment-item__text">The gold standard in tooth replacement — our titanium implants fuse seamlessly with your jaw for a permanent, natural-feeling result. Restore your smile and confidence with lasting precision.</p>
+        <a href="#appointment" class="treatment-item__link" id="treatment-implants-link">Book a Consultation →</a>
+      </div>
+    </div>
+
+    <div class="treatment-item reveal-up">
+      <div class="treatment-item__image">
+        <img src="treatment_room.jpg" alt="Teeth Whitening" loading="lazy" />
+      </div>
+      <div class="treatment-item__content">
+        <span class="treatment-item__num">03</span>
+        <h3 class="treatment-item__title">Teeth<br />Whitening</h3>
+        <p class="treatment-item__text">Professional-grade whitening treatments that deliver dramatic, lasting results. Our precise application techniques ensure even, beautiful whitening while protecting enamel integrity.</p>
+        <a href="#appointment" class="treatment-item__link" id="treatment-whitening-link">Book Whitening →</a>
+      </div>
+    </div>
+
+    <!-- Services grid -->
+    <div class="services-grid reveal-up">
+      <div class="service-tile" id="service-fillings">
+        <span class="service-tile__num">04</span>
+        <h4 class="service-tile__title">Fillings</h4>
+        <p class="service-tile__text">Tooth-coloured composite fillings for invisible, durable restoration.</p>
+      </div>
+      <div class="service-tile" id="service-root-canal">
+        <span class="service-tile__num">05</span>
+        <h4 class="service-tile__title">Root Canal</h4>
+        <p class="service-tile__text">Precision endodontic treatment preserving your natural tooth pain-free.</p>
+      </div>
+      <div class="service-tile" id="service-cosmetic">
+        <span class="service-tile__num">06</span>
+        <h4 class="service-tile__title">Cosmetic Dentistry</h4>
+        <p class="service-tile__text">Veneers, bonding, and full smile design for transformative aesthetic results.</p>
+      </div>
+      <div class="service-tile" id="service-preventive">
+        <span class="service-tile__num">07</span>
+        <h4 class="service-tile__title">Preventive Dentistry</h4>
+        <p class="service-tile__text">Personalised care plans, sealants, and guidance for a lifetime of healthy smiles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="why" id="why" aria-label="Why Choose Us">
+    <div class="why__image-bg">
+      <img src="clinic_exterior.jpg" alt="Praxis am Wall Clinic" loading="lazy" />
+      <div class="why__overlay"></div>
+    </div>
+    <div class="why__content">
+      <div class="why__header reveal-up">
+        <div class="why__label">Why Choose Us</div>
+        <h2 class="why__headline">
+          The Standard We<br /><em>Hold Ourselves To</em>
+        </h2>
+      </div>
+      <div class="why__list">
+        <div class="why__item reveal-up">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Modern, cutting-edge equipment</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.07s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Highly experienced dental team</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.14s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Truly individual consultation</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.21s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Calm, welcoming atmosphere</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.28s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Central Dortmund location</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.35s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Fully transparent treatment plans</span>
+        </div>
+        <div class="why__item reveal-up" style="--delay: 0.42s">
+          <div class="why__item-line" aria-hidden="true"></div>
+          <span class="why__item-text">Gentle, anxiety-free treatment</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="reviews" id="reviews" aria-label="Patient Reviews">
+    <div class="reviews__header reveal-up">
+      <div class="reviews__label">Patient Testimonials</div>
+      <h2 class="reviews__headline">
+        107 Patients,<br /><em>One Story</em>
+      </h2>
+      <div class="reviews__overall">
+        <span class="reviews__stars" aria-label="5 star rating">★★★★★</span>
+        <span class="reviews__score">4.9 on Google</span>
+      </div>
+    </div>
+
+    <div class="reviews__grid">
+      <div class="review-item reveal-up">
+        <div class="review-item__stars" aria-label="5 stars">★★★★★</div>
+        <blockquote class="review-item__text">
+          "Absolutely the best dental practice I've visited. Dr. Koeser took time to explain everything clearly. The cleaning was so thorough and completely pain-free."
+        </blockquote>
+        <div class="review-item__author">
+          <span class="review-item__name">Markus H.</span>
+          <span class="review-item__date">Google Review</span>
+        </div>
+      </div>
+
+      <div class="review-item reveal-up" style="--delay: 0.1s">
+        <div class="review-item__stars" aria-label="5 stars">★★★★★</div>
+        <blockquote class="review-item__text">
+          "The teeth whitening results exceeded my expectations. Professional, friendly, and genuinely caring — I finally found a dentist I trust completely."
+        </blockquote>
+        <div class="review-item__author">
+          <span class="review-item__name">Sophia K.</span>
+          <span class="review-item__date">Google Review</span>
+        </div>
+      </div>
+
+      <div class="review-item reveal-up" style="--delay: 0.2s">
+        <div class="review-item__stars" aria-label="5 stars">★★★★★</div>
+        <blockquote class="review-item__text">
+          "I was very anxious about my implant procedure, but the team made me feel safe and calm. Exceptional care from start to finish."
+        </blockquote>
+        <div class="review-item__author">
+          <span class="review-item__name">Thomas B.</span>
+          <span class="review-item__date">Google Review</span>
+        </div>
+      </div>
+
+      <div class="review-item review-item--featured reveal-up" style="--delay: 0.05s">
+        <div class="review-item__stars" aria-label="5 stars">★★★★★</div>
+        <blockquote class="review-item__text">
+          "The consultation was thorough, honest, and completely pressure-free. Dr. Mentler explained every option with great patience. The clinic feels more like a luxury spa than a dental practice."
+        </blockquote>
+        <div class="review-item__author">
+          <span class="review-item__name">Laura M.</span>
+          <span class="review-item__date">Google Review</span>
+        </div>
+      </div>
+
+      <div class="review-item reveal-up" style="--delay: 0.15s">
+        <div class="review-item__stars" aria-label="5 stars">★★★★★</div>
+        <blockquote class="review-item__text">
+          "Warm, professional, and incredibly skilled. My children now actually look forward to their dental appointments — a true achievement!"
+        </blockquote>
+        <div class="review-item__author">
+          <span class="review-item__name">Anna W.</span>
+          <span class="review-item__date">Google Review</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery" aria-label="Clinic Gallery">
+    <div class="gallery__header reveal-up">
+      <div class="gallery__label">The Space</div>
+      <h2 class="gallery__headline">
+        Designed for<br /><em>Your Comfort</em>
+      </h2>
+    </div>
+    <div class="gallery__masonry">
+      <div class="gallery__item gallery__item--tall reveal-up">
+        <img src="hero_clinic.jpg" alt="Premium Treatment Room" loading="lazy" />
+        <div class="gallery__item-label">Treatment Suite</div>
+      </div>
+      <div class="gallery__item reveal-up" style="--delay: 0.1s">
+        <img src="reception_area.jpg" alt="Elegant Reception" loading="lazy" />
+        <div class="gallery__item-label">Reception</div>
+      </div>
+      <div class="gallery__item reveal-up" style="--delay: 0.2s">
+        <img src="whitening_service.jpg" alt="Whitening Treatment" loading="lazy" />
+        <div class="gallery__item-label">Aesthetic Care</div>
+      </div>
+      <div class="gallery__item gallery__item--wide reveal-up" style="--delay: 0.15s">
+        <img src="treatment_room.jpg" alt="Modern Equipment" loading="lazy" />
+        <div class="gallery__item-label">Modern Equipment</div>
+      </div>
+      <div class="gallery__item reveal-up" style="--delay: 0.25s">
+        <img src="clinic_exterior.jpg" alt="Clinic Exterior" loading="lazy" />
+        <div class="gallery__item-label">Praxis am Wall</div>
+      </div>
+      <div class="gallery__item gallery__item--accent reveal-up" style="--delay: 0.3s">
+        <div class="gallery__accent-content">
+          <span class="gallery__accent-num">✦</span>
+          <p>Central Dortmund<br />Hoher Wall 32</p>
+          <a href="#contact" class="gallery__accent-link" id="gallery-location-link">Get Directions →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== APPOINTMENT CTA ========== -->
+  <section class="cta" id="appointment" aria-label="Book Appointment">
+    <div class="cta__bg-gradient"></div>
+    <div class="cta__floating-orb cta__floating-orb--1" aria-hidden="true"></div>
+    <div class="cta__floating-orb cta__floating-orb--2" aria-hidden="true"></div>
+    <div class="cta__content">
+      <div class="cta__eyebrow reveal-up">Ready When You Are</div>
+      <h2 class="cta__headline reveal-up">
+        Ready for Your Next<br /><em>Dental Visit?</em>
+      </h2>
+      <p class="cta__sub reveal-up">
+        Schedule your appointment today and experience the difference that genuine care and clinical excellence can make.
+      </p>
+      <div class="cta__actions reveal-up">
+        <a href="tel:+4923114187" class="btn btn--cta-primary" id="cta-phone-btn">
+          <span class="btn__icon">📞</span>
+          +49 231 141867
+        </a>
+        <a href="mailto:info@zahnarzt-am-wall.de" class="btn btn--cta-ghost" id="cta-email-btn">Send a Message</a>
+      </div>
+      <p class="cta__address reveal-up">
+        Hoher Wall 32 · 44137 Dortmund · Monday–Friday, 8:00–18:00
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / MAP ========== -->
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="contact__grid">
+      <div class="contact__info reveal-left">
+        <div class="contact__label">Find Us</div>
+        <h2 class="contact__headline">
+          In the Heart<br />of Dortmund
+        </h2>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <span class="contact__detail-label">Address</span>
+            <address class="contact__detail-value">
+              Hoher Wall 32<br />
+              44137 Dortmund<br />
+              Germany
+            </address>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-label">Phone</span>
+            <a href="tel:+4923114187" class="contact__detail-value contact__link" id="contact-phone-link">+49 231 141867</a>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-label">Hours</span>
+            <div class="contact__detail-value">
+              Mon–Fri: 08:00 – 18:00<br />
+              Saturday: By appointment
+            </div>
+          </div>
+        </div>
+        <a href="https://maps.google.com/?q=Hoher+Wall+32+Dortmund" target="_blank" rel="noopener" class="btn btn--outline" id="contact-map-btn">Open in Maps →</a>
+      </div>
+      <div class="contact__map reveal-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.8!2d7.4653!3d51.5136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b919d0a14da1d3%3A0x1!2sHoher+Wall+32%2C+44137+Dortmund!5e0!3m2!1sen!2sde!4v1"
+          title="Praxis am Wall Location"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="footer__logo-mark">✦</span>
+          <span class="footer__logo-text">Praxis am Wall</span>
+        </div>
+        <p class="footer__tagline">Modern Dentistry · Dortmund Innenstadt</p>
+        <p class="footer__address-small">Dr. Koeser & Dr. Mentler · Hoher Wall 32 · 44137 Dortmund</p>
+      </div>
+      <div class="footer__nav">
+        <div class="footer__nav-col">
+          <span class="footer__nav-title">Navigation</span>
+          <a href="#about" class="footer__nav-link">About</a>
+          <a href="#treatments" class="footer__nav-link">Treatments</a>
+          <a href="#reviews" class="footer__nav-link">Reviews</a>
+          <a href="#gallery" class="footer__nav-link">Gallery</a>
+        </div>
+        <div class="footer__nav-col">
+          <span class="footer__nav-title">Services</span>
+          <a href="#treatments" class="footer__nav-link">Teeth Cleaning</a>
+          <a href="#treatments" class="footer__nav-link">Implants</a>
+          <a href="#treatments" class="footer__nav-link">Whitening</a>
+          <a href="#treatments" class="footer__nav-link">Cosmetic</a>
+        </div>
+        <div class="footer__nav-col">
+          <span class="footer__nav-title">Contact</span>
+          <a href="tel:+4923114187" class="footer__nav-link" id="footer-phone-link">+49 231 141867</a>
+          <a href="#contact" class="footer__nav-link">Get Directions</a>
+          <a href="#appointment" class="footer__nav-link">Book Appointment</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2025 Dr. Koeser & Dr. Mentler. All rights reserved.</span>
+      <div class="footer__legal">
+        <a href="#" class="footer__legal-link" id="footer-privacy-link">Privacy Policy</a>
+        <a href="#" class="footer__legal-link" id="footer-imprint-link">Imprint</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
